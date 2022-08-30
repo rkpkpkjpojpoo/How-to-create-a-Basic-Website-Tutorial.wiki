@@ -1,0 +1,3 @@
+Welcome to the RK Studios!
+If your are first here!! Then don't forget to visit my profile...
+NOTE: Create the correct names written on the file or it will not load bye... :)
